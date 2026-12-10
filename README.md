@@ -1,44 +1,33 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:714B67,100:3776AB&height=200&section=header&text=Sarang%20K&fontSize=60&fontColor=ffffff&desc=Python%20%E2%80%A2%20Odoo%20Techno-Functional%20Developer&descSize=20&descAlignY=60&fontAlignY=38" width="100%" alt="Sarang K, Python Odoo Techno-Functional Developer"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,50:714B67,100:00F7FF&height=240&text=SARANG%20K&fontSize=70&fontColor=ffffff&animation=twinkling&stroke=00F7FF&strokeWidth=1" width="100%" alt="Sarang K"/>
 
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&duration=2500&pause=700&color=00F7FF&center=true&vCenter=true&width=700&lines=Python+Odoo+Techno-Functional+Developer;Building+on+Odoo+19;Full+Stack+Developer+%7C+ASP.NET+%7C+React;UI%2FUX+Designer+%7C+Web3+Enthusiast" alt="typing animation"/></p>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=A86F9B&center=true&vCenter=true&width=700&lines=%24+python+odoo-bin+-u+sarang_k;Odoo+Techno-Functional+Developer;Python+%7C+ORM+%7C+XML+%7C+PostgreSQL;Full+Stack+Developer+%7C+ASP.NET+%7C+React;UI%2FUX+Designer+%7C+Web3+Enthusiast" alt="Typing SVG"/>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sarangk2024&label=Profile+Views&color=714B67&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=sarangk2024&label=Profile+Views&color=A855F7&style=for-the-badge" alt="Profile Views"/>
   <a href="https://www.linkedin.com/in/sarangk2003"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:kuttappisarang629@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://threejs-1-wmoh.onrender.com"><img src="https://img.shields.io/badge/Portfolio-Visit-714B67?style=for-the-badge&logo=firefox&logoColor=white"/></a>
+  <a href="https://threejs-1-wmoh.onrender.com"><img src="https://img.shields.io/badge/Portfolio-Visit-A855F7?style=for-the-badge&logo=firefox&logoColor=white"/></a>
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F7FF,50:A855F7,100:FF2E97&height=3" width="100%" alt=""/>
 
-## 🐍 `whoami`
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4bb/512.gif" width="30" alt=""/> Boot sequence
 
-```python
-from odoo import models, fields
-
-
-class SarangK(models.Model):
-    _name = "developer.sarang"
-    _description = "Python Odoo Techno-Functional Developer"
-
-    role     = fields.Char(default="Odoo Trainee @ Cybrosys Technologies")
-    version  = fields.Char(default="Odoo 19")
-    core     = fields.Char(default="Python, PostgreSQL, XML")
-    also     = fields.Char(default="Full Stack, UI/UX, Web3")
-    learning = fields.Char(default="AWS, Agentic AI, System Design")
-
-    def action_collaborate(self):
-        return "Business process in, working module out 🚀"
+```bash
+sarang@odoo:~$ neofetch
+ Role     : Odoo Trainee @ Cybrosys Technologies
+ Focus    : Python | Odoo 20 | PostgreSQL | XML
+ Mode     : Techno-Functional
+ Also     : Full Stack, UI/UX, Web3
+ Learning : AWS, Agentic AI, System Design
+sarang@odoo:~$ ./build_module.sh
+ [##########] business need -> working module
 ```
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F7FF,50:A855F7,100:FF2E97&height=3" width="100%" alt=""/>
 
-## 🟣 Odoo Zone
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="30" alt=""/> Odoo core
 
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2500&pause=700&color=FF2E97&center=true&vCenter=true&width=700&lines=models.py+%E2%9E%9C+views.xml+%E2%9E%9C+security+%E2%9E%9C+deploy" alt="typing animation"/></p>
 <p align="center">
   <img src="https://img.shields.io/badge/Odoo_19-714B67?style=for-the-badge&logo=odoo&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
@@ -63,68 +52,37 @@ flowchart LR
     D --> E[🚀 Working Module]
 ```
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F7FF,50:A855F7,100:FF2E97&height=3" width="100%" alt=""/>
 
-## 🛠️ Full Tech Arsenal
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="30" alt=""/> Tech arsenal
 
-**💻 Languages**
+<h4 align="center">Languages</h4>
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
-</p>
+<p align="center"><img src="https://skillicons.dev/icons?i=py,js,cs,cpp,java,php,dart&theme=dark" alt="py,js,cs,cpp,java,php,dart"/></p>
 
-**🌐 Frontend and Design**
+<h4 align="center">Frontend and design</h4>
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-</p>
+<p align="center"><img src="https://skillicons.dev/icons?i=html,css,react,tailwind,flutter,figma&theme=dark" alt="html,css,react,tailwind,flutter,figma"/></p>
 
-**🔧 Backend and Databases**
+<h4 align="center">Backend and databases</h4>
 
-<p>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-</p>
+<p align="center"><img src="https://skillicons.dev/icons?i=django,fastapi,dotnet,nodejs,express,mysql,postgres,mongodb&theme=dark" alt="django,fastapi,dotnet,nodejs,express,mysql,postgres,mongodb"/></p>
 
-**⚙️ Tools and Platforms**
+<h4 align="center">Tools and platforms</h4>
 
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
-</p>
+<p align="center"><img src="https://skillicons.dev/icons?i=git,github,postman,linux,docker,aws&theme=dark" alt="git,github,postman,linux,docker,aws"/></p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F7FF,50:A855F7,100:FF2E97&height=3" width="100%" alt=""/>
 
-## 📊 `git log --stats`
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="30" alt=""/> GitHub activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sarangk2024&theme=radical" width="48%" alt="GitHub Stats"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sarangk2024&theme=radical" width="48%" alt="Top Languages"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sarangk2024&theme=tokyonight" width="48%" alt="GitHub Stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sarangk2024&theme=tokyonight" width="48%" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=sarangk2024&theme=radical" width="65%" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com/?user=sarangk2024&theme=tokyonight" width="65%" alt="GitHub Streak"/>
 </p>
 
 <p align="center">
@@ -132,21 +90,23 @@ flowchart LR
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sarangk2024&theme=radical&hide_border=true" alt="Contribution Graph"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sarangk2024/Sarangk2024/output/snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/Sarangk2024/Sarangk2024/output/snake.svg" width="100%" alt="Contribution snake animation"/>
+  </picture>
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F7FF,50:A855F7,100:FF2E97&height=3" width="100%" alt=""/>
 
-## 🤝 `./connect.sh`
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f91d/512.gif" width="30" alt=""/> Connect
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sarangk2003"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:kuttappisarang629@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://threejs-1-wmoh.onrender.com"><img src="https://img.shields.io/badge/Portfolio-714B67?style=for-the-badge&logo=firefox&logoColor=white"/></a>
+  <a href="https://threejs-1-wmoh.onrender.com"><img src="https://img.shields.io/badge/Portfolio-A855F7?style=for-the-badge&logo=firefox&logoColor=white"/></a>
 </p>
 
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2500&pause=700&color=A855F7&center=true&vCenter=true&width=700&lines=Thanks+for+visiting!;Open+to+collaboration+and+opportunities" alt="typing animation"/></p>
 <p align="center"><i>"Code is like humor. When you have to explain it, it's bad." – Cory House</i></p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3776AB,100:714B67&height=100&section=footer" width="100%" alt=""/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:714B67&height=120&section=footer&animation=twinkling" width="100%" alt=""/>
