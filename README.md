@@ -29,7 +29,7 @@ sarang@odoo:~$ ./build_module.sh
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2500&pause=700&color=FF2E97&center=true&vCenter=true&width=700&lines=models.py+%E2%9E%9C+views.xml+%E2%9E%9C+security+%E2%9E%9C+deploy" alt="typing animation"/></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Odoo_19-714B67?style=for-the-badge&logo=odoo&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Odoo_20-714B67?style=for-the-badge&logo=odoo&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/XML_Views-E34F26?style=for-the-badge&logo=xml&logoColor=white"/>
